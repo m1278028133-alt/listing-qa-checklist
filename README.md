@@ -1,3 +1,5 @@
+Free samples hub: https://m1278028133-alt.github.io/listing-qa-checklist/ — WhatsApp +86 13393618683
+
 # Amazon Listing Copywriter, Shopify Product Page Rewrite, Short Video Editor — Free Sample First
 
 **Free sample before you pay:** one rewritten product title + 5 bullet points, or one 15-second vertical video sample edit.
@@ -62,3 +64,5 @@ Guides: [Amazon listing title too long truncated mobile fix](amazon-listing-titl
 - [Poster and Brand Visual Design — Free Sample First](poster-and-brand-visual-design-free-sample.md)
 - [AI Product Images and Cover Illustration — Free Sample First](ai-product-image-and-cover-illustration-free-sample.md)
 - [Word / PDF Manual and Report Formatting — Free Sample First](word-pdf-manual-and-report-formatting-free-sample.md)
+- [English to Chinese product page translation — free sample first](english-to-chinese-product-page-translation-free-sample.md)
+- [Customer service reply templates for small shops — free sample first](customer-service-reply-templates-for-small-shops.md)
