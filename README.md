@@ -92,3 +92,6 @@ Guides: [Amazon listing title too long truncated mobile fix](amazon-listing-titl
 
 - [Restaurant Menu Redesign — Free Sample Page Before You Pay](restaurant-menu-redesign-free-sample.md)
 - [Real Estate Listing Description Rewrite — Free Sample Before You Pay](real-estate-listing-description-rewrite-free-sample.md)
+
+- [Photographer Portfolio Website Copy — Free Sample Before You Hire](photographer-portfolio-website-copy-free-sample.md)
+- [Invoice, Quote and Receipt Templates for Small Businesses — Free Sample](invoice-quote-and-receipt-template-free-sample.md)
