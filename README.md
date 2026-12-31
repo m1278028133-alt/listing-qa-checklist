@@ -74,3 +74,6 @@ Guides: [Amazon listing title too long truncated mobile fix](amazon-listing-titl
 
 - [Spreadsheet cleanup service with a free sample first](spreadsheet-cleanup-service-free-sample.md)
 - [Ad copy and email writing with a free sample first](ad-copy-and-email-writing-free-sample.md)
+
+- [AI Video Creator Free Sample for Brands](ai-video-creator-free-sample-for-brands.md)
+- [Market Research and Business Plan Free Sample](market-research-and-business-plan-free-sample.md)
