@@ -46,3 +46,8 @@ Guides: [Amazon listing title too long truncated mobile fix](amazon-listing-titl
 [excel-dashboard-template-for-small-business](excel-dashboard-template-for-small-business.md)
 [powerpoint-presentation-redesign-free-sample](powerpoint-presentation-redesign-free-sample.md)
 [worksheet-and-lesson-plan-pack-for-tutors](worksheet-and-lesson-plan-pack-for-tutors.md)
+
+
+- [UI/UX prototype free sample for MVP founders](ui-ux-prototype-free-sample-for-mvp.md)
+- [Data analysis charts and dashboard mockup for small business](data-analysis-charts-for-small-business.md)
+- [Ebook and workbook template layout free sample](ebook-workbook-template-layout-free-sample.md)
