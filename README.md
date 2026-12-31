@@ -66,3 +66,8 @@ Guides: [Amazon listing title too long truncated mobile fix](amazon-listing-titl
 - [Word / PDF Manual and Report Formatting — Free Sample First](word-pdf-manual-and-report-formatting-free-sample.md)
 - [English to Chinese product page translation — free sample first](english-to-chinese-product-page-translation-free-sample.md)
 - [Customer service reply templates for small shops — free sample first](customer-service-reply-templates-for-small-shops.md)
+
+- [Website landing page and mini game free sample before hiring](website-landing-page-and-mini-game-free-sample.md)
+- [Automation workflow and project plan free sample for small teams](automation-workflow-and-project-plan-free-sample.md)
+
+
