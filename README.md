@@ -89,3 +89,6 @@ Guides: [Amazon listing title too long truncated mobile fix](amazon-listing-titl
 - [YouTube Thumbnail and Title Help — Free Sample Before You Hire](youtube-thumbnail-and-title-free-sample.md)
 
 
+
+- [Restaurant Menu Redesign — Free Sample Page Before You Pay](restaurant-menu-redesign-free-sample.md)
+- [Real Estate Listing Description Rewrite — Free Sample Before You Pay](real-estate-listing-description-rewrite-free-sample.md)
