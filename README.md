@@ -10,6 +10,22 @@ Contact: WhatsApp **+86 13393618683** · Email **m1278028133@gmail.com** · Five
 - Short video editing: 15–45s vertical 1080×1920, hook-first, subtitles synced to voiceover
 - Spreadsheet / data cleanup, customer reply templates, English–Chinese translation
 - Simple landing pages, mini web tools and mini-games
+- Copywriting: articles, ads, emails and scripts
+- Poster, brand and visual layout design
+- AI product images, illustrations and covers
+- UI/UX page design and prototypes
+- Desktop software and business tools
+- Data analysis, charts and reports
+- Excel formulas, templates and dashboards
+- PPT business decks, courseware and pitch decks
+- Word/PDF manuals, reports and formatting
+- Ecommerce product research and store content
+- Social media topics, scripts and account planning
+- Teaching plans, exercises and course materials
+- Market and competitor research
+- Digital products: templates, ebooks and toolkits
+- AI assistants, knowledge bases and content tools
+- Project and process plans, operations documents
 
 ## Trial prices
 - US$25 title + 5 bullets rewrite
