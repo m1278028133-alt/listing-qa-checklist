@@ -82,3 +82,5 @@ Guides: [Amazon listing title too long truncated mobile fix](amazon-listing-titl
 - [Resume and Freelancer Profile Rewrite — Free Sample](resume-and-profile-rewrite-free-sample.md)
 
 
+- [Etsy listing photos and description not converting? Free sample first](etsy-listing-photos-and-description-free-sample.md)
+- [Podcast show notes and short clips from one episode — free sample](podcast-show-notes-and-clips-free-sample.md)
