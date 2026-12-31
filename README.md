@@ -77,3 +77,8 @@ Guides: [Amazon listing title too long truncated mobile fix](amazon-listing-titl
 
 - [AI Video Creator Free Sample for Brands](ai-video-creator-free-sample-for-brands.md)
 - [Market Research and Business Plan Free Sample](market-research-and-business-plan-free-sample.md)
+
+- [Online Course Outline and Slides Help — Free Sample](online-course-outline-and-slides-free-sample.md)
+- [Resume and Freelancer Profile Rewrite — Free Sample](resume-and-profile-rewrite-free-sample.md)
+
+
