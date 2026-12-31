@@ -58,3 +58,7 @@ Guides: [Amazon listing title too long truncated mobile fix](amazon-listing-titl
 - [Small business tool or desktop app free sample before hiring](small-business-tool-or-desktop-app-free-sample.md)
 - [SOP and process documentation for small teams free sample](sop-and-process-documentation-for-small-teams.md)
 - [Ecommerce product research report free sample](ecommerce-product-research-report-free-sample.md)
+
+- [Poster and Brand Visual Design — Free Sample First](poster-and-brand-visual-design-free-sample.md)
+- [AI Product Images and Cover Illustration — Free Sample First](ai-product-image-and-cover-illustration-free-sample.md)
+- [Word / PDF Manual and Report Formatting — Free Sample First](word-pdf-manual-and-report-formatting-free-sample.md)
