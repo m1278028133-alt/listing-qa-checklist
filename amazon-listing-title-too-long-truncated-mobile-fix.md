@@ -1,0 +1,4 @@
+# Amazon listing title too long truncated mobile fix
+If your Amazon listing title is too long, mobile shoppers see the first part, an ellipsis, and nothing that makes them tap. The first roughly 60 characters must carry the whole buying decision: 1) exact product noun phrase, 2) who it is for, 3) the deciding specification (size/count/compatibility), 4) only then secondary keywords. Count characters, check at phone width, confirm your category limit in Seller Central.
+Checklist: first 60 characters say what it is and who it is for; no synonym stuffing; no absolute claims; no competitor brands; size/count visible before the cut.
+Free sample: send one product link to WhatsApp +86 13393618683 or m1278028133@gmail.com, subject "Free sample", get a rewritten title + 5 bullets before paying. Trial US$25, 48h. No ranking or sales promises.
