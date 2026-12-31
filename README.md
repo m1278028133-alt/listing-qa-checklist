@@ -95,3 +95,6 @@ Guides: [Amazon listing title too long truncated mobile fix](amazon-listing-titl
 
 - [Photographer Portfolio Website Copy — Free Sample Before You Hire](photographer-portfolio-website-copy-free-sample.md)
 - [Invoice, Quote and Receipt Templates for Small Businesses — Free Sample](invoice-quote-and-receipt-template-free-sample.md)
+
+- [Wedding Vendor Website Copy — Free Sample](wedding-vendor-website-copy-free-sample.md)
+- [AI Ad Video Editing — Free Sample](ai-ad-video-editing-free-sample.md)
