@@ -26,6 +26,7 @@ Contact: WhatsApp **+86 13393618683** · Email **m1278028133@gmail.com** · Five
 - Digital products: templates, ebooks and toolkits
 - AI assistants, knowledge bases and content tools
 - Project and process plans, operations documents
+-  Excel dashboards, PowerPoint redesign, worksheets and lesson plans, poster and social design, data analysis charts
 
 ## Trial prices
 - US$25 title + 5 bullets rewrite
@@ -41,3 +42,7 @@ Contact: WhatsApp **+86 13393618683** · Email **m1278028133@gmail.com** · Five
 Keywords: amazon listing copywriter, amazon listing optimization, shopify product description writer, product page rewrite, short video editor for ecommerce, indie game promo video editor, spreadsheet cleanup service
 
 Guides: [Amazon listing title too long truncated mobile fix](amazon-listing-title-too-long-truncated-mobile-fix.md) · [Amazon backend search terms byte limit how to fill](amazon-backend-search-terms-byte-limit-how-to-fill.md) · [Short video editor free sample before hiring](short-video-editor-free-sample-before-hiring.md)
+
+[excel-dashboard-template-for-small-business](excel-dashboard-template-for-small-business.md)
+[powerpoint-presentation-redesign-free-sample](powerpoint-presentation-redesign-free-sample.md)
+[worksheet-and-lesson-plan-pack-for-tutors](worksheet-and-lesson-plan-pack-for-tutors.md)
