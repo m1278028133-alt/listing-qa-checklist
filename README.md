@@ -50,4 +50,7 @@ Guides: [Amazon listing title too long truncated mobile fix](amazon-listing-titl
 
 - [UI/UX prototype free sample for MVP founders](ui-ux-prototype-free-sample-for-mvp.md)
 - [Data analysis charts and dashboard mockup for small business](data-analysis-charts-for-small-business.md)
+- [Social Media Content Calendar + Short Video Scripts (Free Sample First)](social-media-content-calendar-and-scripts.md)
+- [Competitor Research Report for Small Businesses (Free Sample First)](competitor-research-report-free-sample.md)
+- [AI FAQ Knowledge Base Setup for Small Businesses (Free Sample First)](ai-faq-knowledge-base-for-small-business.md)
 - [Ebook and workbook template layout free sample](ebook-workbook-template-layout-free-sample.md)
