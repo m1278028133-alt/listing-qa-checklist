@@ -84,3 +84,8 @@ Guides: [Amazon listing title too long truncated mobile fix](amazon-listing-titl
 
 - [Etsy listing photos and description not converting? Free sample first](etsy-listing-photos-and-description-free-sample.md)
 - [Podcast show notes and short clips from one episode — free sample](podcast-show-notes-and-clips-free-sample.md)
+
+- [Google Review Reply Templates for Local Businesses — Free Sample](google-review-reply-templates-for-local-business.md)
+- [YouTube Thumbnail and Title Help — Free Sample Before You Hire](youtube-thumbnail-and-title-free-sample.md)
+
+
