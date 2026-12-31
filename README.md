@@ -54,3 +54,7 @@ Guides: [Amazon listing title too long truncated mobile fix](amazon-listing-titl
 - [Competitor Research Report for Small Businesses (Free Sample First)](competitor-research-report-free-sample.md)
 - [AI FAQ Knowledge Base Setup for Small Businesses (Free Sample First)](ai-faq-knowledge-base-for-small-business.md)
 - [Ebook and workbook template layout free sample](ebook-workbook-template-layout-free-sample.md)
+
+- [Small business tool or desktop app free sample before hiring](small-business-tool-or-desktop-app-free-sample.md)
+- [SOP and process documentation for small teams free sample](sop-and-process-documentation-for-small-teams.md)
+- [Ecommerce product research report free sample](ecommerce-product-research-report-free-sample.md)
