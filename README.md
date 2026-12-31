@@ -1,36 +1,25 @@
-# listing-qa-checklist
+# Amazon Listing Copywriter, Shopify Product Page Rewrite, Short Video Editor — Free Sample First
 
-一份可直接套用的 Listing 上架前 QA 检查清单样品，帮助在发布前逐项核对、减少遗漏与返工。
+**Free sample before you pay:** one rewritten product title + 5 bullet points, or one 15-second vertical video sample edit.
 
-## 全方位服务
+Contact: WhatsApp **+86 13393618683** · Email **m1278028133@gmail.com** · Fiverr **shawnmo_listing**
 
-围绕 Listing 从准备到上线的全流程提供支持，包括但不限于：
+## Services
+- Amazon listing audit and rewrite: keyword map, title, bullet points, product description, backend search terms, image plan
+- Shopify / WooCommerce product page copy rewrite
+- Short video editing: 15–45s vertical 1080×1920, hook-first, subtitles synced to voiceover
+- Spreadsheet / data cleanup, customer reply templates, English–Chinese translation
+- Simple landing pages, mini web tools and mini-games
 
-- **内容核对**：标题、卖点、规格参数、详情描述的完整性与一致性检查
-- **图片检查**：主图、副图、详情图的清晰度、顺序、尺寸与图文对应关系
-- **信息校验**：价格、库存、变体（颜色 / 尺寸 / 型号）、类目与属性填写
-- **合规自查**：敏感词、夸大宣传、侵权风险等常见问题的初步排查
-- **上线复检**：发布后页面展示、链接、移动端排版的再次确认
-- **优化建议**：根据检查结果给出可执行的修改清单与优先级排序
+## Trial prices
+- US$25 title + 5 bullets rewrite
+- US$75 full listing audit + rewrite
+- US$35 for 3 short video edits
+- 48-hour delivery, PayPal / Fiverr
 
-## 免费样品
+## How it works
+1. Send one product link or raw footage on WhatsApp or email, subject "Free sample".
+2. Get the free sample first.
+3. Pay only if you want the full job. No ranking or sales promises; unverified product parameters are flagged, never invented.
 
-本仓库即为免费样品，可自由查看、下载与参考使用。
-
-如需针对你自己的 Listing 做一份专属检查样品，欢迎通过下方邮箱联系，说明你的类目与需求，即可申请免费样品，先看效果再决定是否深入合作。
-
-## 样品清单（节选）
-
-- [ ] 标题包含核心关键词且无错别字、特殊符号滥用
-- [ ] 主图清晰、主体突出，副图覆盖主要卖点与使用场景
-- [ ] 规格、材质、尺寸、包装清单与实物一致
-- [ ] 价格、优惠、库存与变体对应无误
-- [ ] 详情描述无敏感词与夸大承诺
-- [ ] 类目、属性、标签填写完整
-- [ ] 移动端预览排版正常，链接可正常打开
-
-## 联系方式
-
-- 个人邮箱：m1278028133@gmail.com
-
-欢迎来信咨询全方位服务详情，或直接申请免费样品。
+Keywords: amazon listing copywriter, amazon listing optimization, shopify product description writer, product page rewrite, short video editor for ecommerce, indie game promo video editor, spreadsheet cleanup service
