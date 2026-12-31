@@ -71,3 +71,6 @@ Guides: [Amazon listing title too long truncated mobile fix](amazon-listing-titl
 - [Automation workflow and project plan free sample for small teams](automation-workflow-and-project-plan-free-sample.md)
 
 
+
+- [Spreadsheet cleanup service with a free sample first](spreadsheet-cleanup-service-free-sample.md)
+- [Ad copy and email writing with a free sample first](ad-copy-and-email-writing-free-sample.md)
