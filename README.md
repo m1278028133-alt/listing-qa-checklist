@@ -113,3 +113,6 @@ Guides: [Amazon listing title too long truncated mobile fix](amazon-listing-titl
 
 - [Moving Company Quote Page and Review Replies — Free Sample](moving-company-quote-page-and-review-replies-free-sample.md)
 - [Tutoring Center Enrollment Page and FAQ — Free Sample](tutoring-center-enrollment-page-and-faq-free-sample.md)
+
+- [Childcare / Daycare Enrollment Page and Parent FAQ — Free Sample](childcare-daycare-enrollment-page-and-faq-free-sample.md)
+- [Salon / Barbershop Booking Page and Review Replies — Free Sample](salon-barber-booking-page-and-review-replies-free-sample.md)
