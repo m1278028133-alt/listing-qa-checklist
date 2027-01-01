@@ -101,3 +101,6 @@ Guides: [Amazon listing title too long truncated mobile fix](amazon-listing-titl
 
 - [Airbnb and Short-Term Rental Listing Description Rewrite — Free Sample](airbnb-short-term-rental-listing-description-rewrite-free-sample.md)
 - [Coach and Consultant Lead Magnet Landing Page Copy — Free Sample](coach-consultant-lead-magnet-landing-page-copy-free-sample.md)
+
+- [Dental Clinic Social Media Posts & Google Review Replies — Free Sample](dental-clinic-social-media-posts-and-review-replies-free-sample.md)
+- [Gym Membership Landing Page & Class Schedule Copy — Free Sample](fitness-gym-membership-landing-page-and-class-schedule-copy-free-sample.md)
