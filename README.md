@@ -98,3 +98,6 @@ Guides: [Amazon listing title too long truncated mobile fix](amazon-listing-titl
 
 - [Wedding Vendor Website Copy — Free Sample](wedding-vendor-website-copy-free-sample.md)
 - [AI Ad Video Editing — Free Sample](ai-ad-video-editing-free-sample.md)
+
+- [Airbnb and Short-Term Rental Listing Description Rewrite — Free Sample](airbnb-short-term-rental-listing-description-rewrite-free-sample.md)
+- [Coach and Consultant Lead Magnet Landing Page Copy — Free Sample](coach-consultant-lead-magnet-landing-page-copy-free-sample.md)
