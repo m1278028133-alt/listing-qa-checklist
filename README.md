@@ -116,3 +116,5 @@ Guides: [Amazon listing title too long truncated mobile fix](amazon-listing-titl
 
 - [Childcare / Daycare Enrollment Page and Parent FAQ — Free Sample](childcare-daycare-enrollment-page-and-faq-free-sample.md)
 - [Salon / Barbershop Booking Page and Review Replies — Free Sample](salon-barber-booking-page-and-review-replies-free-sample.md)
+- [Auto repair shop booking page and review replies — free sample](auto-repair-shop-booking-page-and-review-replies-free-sample.md)
+- [Accounting firm client onboarding FAQ and checklist — free sample](accounting-firm-client-onboarding-faq-and-checklist-free-sample.md)
