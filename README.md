@@ -104,3 +104,6 @@ Guides: [Amazon listing title too long truncated mobile fix](amazon-listing-titl
 
 - [Dental Clinic Social Media Posts & Google Review Replies — Free Sample](dental-clinic-social-media-posts-and-review-replies-free-sample.md)
 - [Gym Membership Landing Page & Class Schedule Copy — Free Sample](fitness-gym-membership-landing-page-and-class-schedule-copy-free-sample.md)
+
+- [Home Cleaning Service Booking Page and Review Replies — Free Sample](home-cleaning-service-booking-page-and-review-replies-free-sample.md)
+- [Vet Clinic Appointment Reminders and FAQ — Free Sample](vet-clinic-appointment-reminders-and-faq-free-sample.md)
