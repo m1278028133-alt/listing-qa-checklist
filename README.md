@@ -129,3 +129,8 @@ Guides: [Amazon listing title too long truncated mobile fix](amazon-listing-titl
 
 - [Optician / Eyewear Shop Booking Page and Review Replies — Free Sample](optician-eyewear-shop-booking-page-and-review-replies-free-sample.md)
 - [Pest Control Service Page and FAQ — Free Sample](pest-control-service-page-and-faq-free-sample.md)
+
+
+- [Driving School Lesson Booking Page and FAQ — Free Sample](driving-school-lesson-booking-page-and-faq-free-sample.md)
+
+- [Music School Trial Lesson Page and FAQ — Free Sample](music-school-trial-lesson-page-and-faq-free-sample.md)
