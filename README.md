@@ -118,3 +118,5 @@ Guides: [Amazon listing title too long truncated mobile fix](amazon-listing-titl
 - [Salon / Barbershop Booking Page and Review Replies — Free Sample](salon-barber-booking-page-and-review-replies-free-sample.md)
 - [Auto repair shop booking page and review replies — free sample](auto-repair-shop-booking-page-and-review-replies-free-sample.md)
 - [Accounting firm client onboarding FAQ and checklist — free sample](accounting-firm-client-onboarding-faq-and-checklist-free-sample.md)
+
+- [Bakery and cafe preorder page and menu copy — free sample](bakery-cafe-preorder-page-and-menu-copy-free-sample.md)
