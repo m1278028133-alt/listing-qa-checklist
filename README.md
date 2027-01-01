@@ -107,3 +107,6 @@ Guides: [Amazon listing title too long truncated mobile fix](amazon-listing-titl
 
 - [Home Cleaning Service Booking Page and Review Replies — Free Sample](home-cleaning-service-booking-page-and-review-replies-free-sample.md)
 - [Vet Clinic Appointment Reminders and FAQ — Free Sample](vet-clinic-appointment-reminders-and-faq-free-sample.md)
+
+- [Law Firm Client Intake FAQ and Booking Page Copy — Free Sample](law-firm-client-intake-faq-and-booking-page-copy-free-sample.md)
+- [Plumber & HVAC Service Page and Review Replies — Free Sample](plumber-hvac-service-page-and-review-replies-free-sample.md)
