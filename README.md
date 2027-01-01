@@ -123,3 +123,6 @@ Guides: [Amazon listing title too long truncated mobile fix](amazon-listing-titl
 
 - [Florist Flower Delivery Page and Review Replies — Free Sample](florist-flower-delivery-page-and-review-replies-free-sample.md)
 - [Locksmith Emergency Service Page and FAQ — Free Sample](locksmith-emergency-service-page-and-faq-free-sample.md)
+
+- [Accounting & Bookkeeping Firm Client FAQ and Onboarding Copy — Free Sample](accounting-bookkeeping-firm-client-faq-and-onboarding-copy-free-sample.md)
+- [Physiotherapy Clinic Booking Page and Review Replies — Free Sample](physiotherapy-clinic-booking-page-and-review-replies-free-sample.md)
