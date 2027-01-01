@@ -126,3 +126,6 @@ Guides: [Amazon listing title too long truncated mobile fix](amazon-listing-titl
 
 - [Accounting & Bookkeeping Firm Client FAQ and Onboarding Copy — Free Sample](accounting-bookkeeping-firm-client-faq-and-onboarding-copy-free-sample.md)
 - [Physiotherapy Clinic Booking Page and Review Replies — Free Sample](physiotherapy-clinic-booking-page-and-review-replies-free-sample.md)
+
+- [Optician / Eyewear Shop Booking Page and Review Replies — Free Sample](optician-eyewear-shop-booking-page-and-review-replies-free-sample.md)
+- [Pest Control Service Page and FAQ — Free Sample](pest-control-service-page-and-faq-free-sample.md)
