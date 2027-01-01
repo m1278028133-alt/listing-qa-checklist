@@ -120,3 +120,6 @@ Guides: [Amazon listing title too long truncated mobile fix](amazon-listing-titl
 - [Accounting firm client onboarding FAQ and checklist — free sample](accounting-firm-client-onboarding-faq-and-checklist-free-sample.md)
 
 - [Bakery and cafe preorder page and menu copy — free sample](bakery-cafe-preorder-page-and-menu-copy-free-sample.md)
+
+- [Florist Flower Delivery Page and Review Replies — Free Sample](florist-flower-delivery-page-and-review-replies-free-sample.md)
+- [Locksmith Emergency Service Page and FAQ — Free Sample](locksmith-emergency-service-page-and-faq-free-sample.md)
