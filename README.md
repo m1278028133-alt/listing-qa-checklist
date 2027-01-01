@@ -110,3 +110,6 @@ Guides: [Amazon listing title too long truncated mobile fix](amazon-listing-titl
 
 - [Law Firm Client Intake FAQ and Booking Page Copy — Free Sample](law-firm-client-intake-faq-and-booking-page-copy-free-sample.md)
 - [Plumber & HVAC Service Page and Review Replies — Free Sample](plumber-hvac-service-page-and-review-replies-free-sample.md)
+
+- [Moving Company Quote Page and Review Replies — Free Sample](moving-company-quote-page-and-review-replies-free-sample.md)
+- [Tutoring Center Enrollment Page and FAQ — Free Sample](tutoring-center-enrollment-page-and-faq-free-sample.md)
