@@ -55,6 +55,9 @@ Guides: [Amazon listing title too long truncated mobile fix](amazon-listing-titl
 - [Social Media Content Calendar + Short Video Scripts (Free Sample First)](social-media-content-calendar-and-scripts.md)
 - [Competitor Research Report for Small Businesses (Free Sample First)](competitor-research-report-free-sample.md)
 - [AI FAQ Knowledge Base Setup for Small Businesses (Free Sample First)](ai-faq-knowledge-base-for-small-business.md)
+
+- [Wedding Venue Tour Booking Page and FAQ — Free Sample](wedding-venue-tour-booking-page-and-faq-free-sample.md)
+- [Martial Arts School Trial Class Page and FAQ — Free Sample](martial-arts-school-trial-class-page-and-faq-free-sample.md)
 - [Ebook and workbook template layout free sample](ebook-workbook-template-layout-free-sample.md)
 
 - [Small business tool or desktop app free sample before hiring](small-business-tool-or-desktop-app-free-sample.md)
