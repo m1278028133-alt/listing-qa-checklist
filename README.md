@@ -145,3 +145,7 @@ Guides: [Amazon listing title too long truncated mobile fix](amazon-listing-titl
 
 - [Tattoo Studio Booking Page and Aftercare FAQ — Free Sample](tattoo-studio-booking-page-and-aftercare-faq-free-sample.md)
 - [Coworking Space Tour Booking Page and FAQ — Free Sample](coworking-space-tour-booking-page-and-faq-free-sample.md)
+
+- [Interior Design Studio Consultation Page and FAQ — Free Sample](interior-design-studio-consultation-page-and-faq-free-sample.md)
+
+- [Pet Grooming Booking Page and Review Replies — Free Sample](pet-grooming-booking-page-and-review-replies-free-sample.md)
