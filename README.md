@@ -134,3 +134,8 @@ Guides: [Amazon listing title too long truncated mobile fix](amazon-listing-titl
 - [Driving School Lesson Booking Page and FAQ — Free Sample](driving-school-lesson-booking-page-and-faq-free-sample.md)
 
 - [Music School Trial Lesson Page and FAQ — Free Sample](music-school-trial-lesson-page-and-faq-free-sample.md)
+
+
+- [Hotel Guest FAQ and Review Replies — Free Sample](hotel-guest-faq-and-review-replies-free-sample.md)
+
+- [Car Wash Membership Page and Review Replies — Free Sample](car-wash-membership-page-and-review-replies-free-sample.md)
