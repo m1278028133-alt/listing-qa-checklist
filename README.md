@@ -139,3 +139,6 @@ Guides: [Amazon listing title too long truncated mobile fix](amazon-listing-titl
 - [Hotel Guest FAQ and Review Replies — Free Sample](hotel-guest-faq-and-review-replies-free-sample.md)
 
 - [Car Wash Membership Page and Review Replies — Free Sample](car-wash-membership-page-and-review-replies-free-sample.md)
+
+- [Photography Studio Mini Session Booking Page and FAQ — Free Sample](photography-studio-mini-session-booking-page-and-faq-free-sample.md)
+- [Ecommerce Product Bundle Landing Page Copy — Free Sample](ecommerce-product-bundle-landing-page-copy-free-sample.md)
