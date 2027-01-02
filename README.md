@@ -142,3 +142,6 @@ Guides: [Amazon listing title too long truncated mobile fix](amazon-listing-titl
 
 - [Photography Studio Mini Session Booking Page and FAQ — Free Sample](photography-studio-mini-session-booking-page-and-faq-free-sample.md)
 - [Ecommerce Product Bundle Landing Page Copy — Free Sample](ecommerce-product-bundle-landing-page-copy-free-sample.md)
+
+- [Tattoo Studio Booking Page and Aftercare FAQ — Free Sample](tattoo-studio-booking-page-and-aftercare-faq-free-sample.md)
+- [Coworking Space Tour Booking Page and FAQ — Free Sample](coworking-space-tour-booking-page-and-faq-free-sample.md)
