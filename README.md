@@ -149,3 +149,6 @@ Guides: [Amazon listing title too long truncated mobile fix](amazon-listing-titl
 - [Interior Design Studio Consultation Page and FAQ — Free Sample](interior-design-studio-consultation-page-and-faq-free-sample.md)
 
 - [Pet Grooming Booking Page and Review Replies — Free Sample](pet-grooming-booking-page-and-review-replies-free-sample.md)
+
+- [Food Truck Catering Booking Page and Menu Copy — Free Sample](food-truck-catering-booking-page-and-menu-copy-free-sample.md)
+- [Community Event Page and Volunteer FAQ — Free Sample](community-event-page-and-volunteer-faq-free-sample.md)
