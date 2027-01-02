@@ -152,3 +152,5 @@ Guides: [Amazon listing title too long truncated mobile fix](amazon-listing-titl
 
 - [Food Truck Catering Booking Page and Menu Copy — Free Sample](food-truck-catering-booking-page-and-menu-copy-free-sample.md)
 - [Community Event Page and Volunteer FAQ — Free Sample](community-event-page-and-volunteer-faq-free-sample.md)
+- [Escape Room Booking Page and Group FAQ — Free Sample](escape-room-booking-page-and-group-faq-free-sample.md)
+- [Boat Tour Booking Page and Guest FAQ — Free Sample](boat-tour-booking-page-and-guest-faq-free-sample.md)
